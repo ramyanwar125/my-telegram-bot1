@@ -1,0 +1,12 @@
+pyrogram
+TgCrypto
+firebase-admin
+requests
+aiohttp
+cloudscraper
+psutil
+yt-dlp
+nest_asyncio
+pyTelegramBotAPI
+flask
+requests
