@@ -167,7 +167,7 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration ---
-TOKEN = '9243105860:AAEN3EHOzBWKm_XGmY1aQK0fWsA9f7QuzWk'
+TOKEN = '8502437852:AAEkVkXwR59kgD4y9cDHYbXQLo-SeWm_o4U'
 OWNER_ID = 7349033289
 ADMIN_ID = 7349033289
 YOUR_USERNAME = 'TOP_1UP'
